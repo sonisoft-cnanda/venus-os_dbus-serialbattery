@@ -37,6 +37,7 @@ from bms.daren_485 import Daren485
 from bms.ecs import Ecs
 from bms.eg4_lifepower import EG4_Lifepower
 from bms.eg4_ll import EG4_LL
+from bms.evtv_tesla_bms import EVTVTeslaBMS
 from bms.felicity import Felicity
 from bms.heltecmodbus import HeltecModbus
 from bms.hlpdatabms4s import HLPdataBMS4S
